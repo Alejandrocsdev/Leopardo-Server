@@ -1,0 +1,25 @@
+{
+  "name": "leopardo-server",
+  "version": "1.0.0",
+  "description": "> A reference implementation server built on top of the Node-App framework.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alejandrocsdev/Node-App-Server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Alejandrocsdev/Node-App-Server/issues"
+  },
+  "homepage": "https://github.com/Alejandrocsdev/Node-App-Server#readme",
+  "dependencies": {
+    "leopardo": "^1.4.0"
+  }
+}
